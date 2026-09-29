@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Parinitha B K | Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Newsreader:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a0d09;--panel:#11170f;--ink:#ebe6d0;--muted:#a8a58f;--line:#2b3626;--rad:#b4ff3c;--red:#ff4d2e;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:1rem}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.15rem/1.65 Newsreader,Georgia,serif}
+h1,h2,h3,.words{font-family:"Big Shoulders Display",Impact,sans-serif;margin:0;line-height:.95}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--rad);outline-offset:4px}
+.wrap{max-width:66rem;margin:0 auto;padding:0 1.25rem}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;padding:3rem 0 4rem}
+.badge{display:inline-flex;align-items:center;gap:.6rem;margin:0 0 1.4rem;padding:.3rem .95rem;border:1px solid var(--line);border-radius:999px;font-size:1rem;color:var(--muted)}
+.badge i{width:.6rem;height:.6rem;border-radius:50%;background:var(--rad);box-shadow:0 0 12px var(--rad);animation:breathe 2.4s ease-in-out infinite}
+@keyframes breathe{50%{opacity:.35}}
+h1{font-size:clamp(4rem,13vw,9.5rem);font-weight:900;text-transform:uppercase;letter-spacing:-.01em}
+h1 em{display:block;font-style:normal;color:var(--rad);text-shadow:0 0 30px rgba(180,255,60,.45)}
+.role{margin:1.4rem 0 0;max-width:26rem;color:var(--muted);font-style:italic}
+.dial{width:100%;max-width:34rem;height:auto;justify-self:center;overflow:visible}
+.face{fill:var(--panel);stroke:var(--line);stroke-width:3}
+.ring{font:700 15px "Big Shoulders Display",sans-serif;fill:var(--muted)}
+.spin{transform-origin:200px 200px;animation:spin 90s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.tick{stroke:var(--rad);stroke-linecap:round;opacity:.85}
+.nav text{font:900 21px "Big Shoulders Display",sans-serif;letter-spacing:2px;fill:var(--ink);text-anchor:middle;transition:fill .2s}
+.nav a:hover text,.nav a:focus-visible text{fill:var(--rad)}
+.hand{stroke:var(--rad);stroke-linecap:round;filter:url(#gl)}
+.sec{stroke:var(--red);stroke-linecap:round}
+section{display:grid;grid-template-columns:11rem 1fr;gap:1.5rem 2rem;padding:3.5rem 0;border-top:1px solid var(--line)}
+h2{font-size:2.4rem;font-weight:700;color:var(--rad)}
+p{margin:0 0 1rem;max-width:40rem}
+.lead{font-size:1.5rem;line-height:1.4;color:var(--ink)}
+.row{padding:.6rem 0 1.4rem}
+.row small{display:block;color:var(--muted);font-size:1rem;margin-bottom:.3rem}
+.words{display:flex;flex-wrap:wrap;gap:.2rem 1.6rem;font-size:clamp(2.2rem,6vw,3.6rem);font-weight:700;text-transform:uppercase}
+.words b{font-weight:inherit;transition:color .2s,text-shadow .2s}
+.words b:hover{color:var(--rad);text-shadow:0 0 22px rgba(180,255,60,.7)}
+.scale{height:9px;margin-top:.7rem;background:repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px 12px)}
+.learn .words{color:var(--rad)}
+.pips{list-style:none;margin:0;padding:0;display:grid;gap:1.4rem}
+.pips li{padding-left:2rem;position:relative}
+.pips li::before{content:"";position:absolute;left:0;top:.55rem;width:.75rem;height:.75rem;border-radius:50%;background:var(--rad);box-shadow:0 0 14px var(--rad)}
+.pips h3{font-size:1.9rem;font-weight:700;margin-bottom:.2rem}
+.pips p{margin:0;color:var(--muted)}
+.plates{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem}
+.plate{border:1px dashed var(--line);border-radius:.4rem;padding:1.3rem;min-height:10rem;transition:border-color .3s,transform .3s}
+.plate:hover{border-color:var(--rad);transform:translateY(-5px)}
+.plate h3{font-size:1.7rem;margin-bottom:.4rem}
+.plate p{margin:0;color:var(--muted)}
+.hello{font-size:clamp(2.6rem,9vw,6.5rem);font-weight:900;text-transform:uppercase;margin-bottom:1.4rem}
+.links{display:flex;gap:1.6rem;flex-wrap:wrap}
+.links a{font:700 2.2rem "Big Shoulders Display",sans-serif;text-transform:uppercase;text-decoration:none;border-bottom:4px solid var(--rad);transition:color .2s,text-shadow .2s}
+.links a:hover{color:var(--rad);text-shadow:0 0 20px rgba(180,255,60,.6)}
+footer{padding:2rem 0;color:var(--muted);font-size:1rem;border-top:1px solid var(--line)}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:1.5rem}section{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.spin,.badge i{animation:none}.rv{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+<div>
+<p class="badge"><i></i>Open to internships and collaborations</p>
+<h1>Parinitha<em>B K</em></h1>
+<p class="role">Computer Science and Engineering student, developer and IoT enthusiast. Turning ideas into practical projects.</p>
+</div>
+<svg class="dial" viewBox="0 0 400 400" role="img" aria-label="Clock dial showing the current time. Labels around it link to About, Skills, Activities and Contact.">
+<defs><filter id="gl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<path id="rp" d="M200,200 m-138,0 a138,138 0 1,1 276,0 a138,138 0 1,1 -276,0"/></defs>
+<circle class="face" cx="200" cy="200" r="194"/>
+<g id="ticks"></g>
+<g class="spin"><text class="ring"><textPath href="#rp" textLength="860">ENGINEERING STUDENT • DEVELOPER • IOT ENTHUSIAST • </textPath></text></g>
+<g class="nav">
+<a href="#about"><text x="200" y="100">ABOUT</text></a>
+<a href="#skills"><text x="292" y="207">SKILLS</text></a>
+<a href="#activities"><text x="200" y="312">ACTIVITIES</text></a>
+<a href="#contact"><text x="108" y="207">CONTACT</text></a>
+</g>
+<line class="hand" id="hh" x1="200" y1="200" x2="200" y2="140" stroke-width="8"/>
+<line class="hand" id="mh" x1="200" y1="200" x2="200" y2="108" stroke-width="5"/>
+<line class="sec" id="sh" x1="200" y1="222" x2="200" y2="96" stroke-width="2"/>
+<circle cx="200" cy="200" r="8" fill="#ff4d2e"/>
+</svg>
+</header>
+
+<section id="about">
+<h2>About</h2>
+<div class="rv">
+<p class="lead">I enjoy exploring different areas of technology and turning ideas into practical solutions.</p>
+<p>I work with Java, Python and C, and I'm currently exploring IoT and emerging technologies. I learn best by doing: hackathons, technical events, workshops and collaborative projects. I keep improving my programming, problem-solving and development skills, and I want to build projects that create real-world impact.</p>
+</div>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<div>
+<div class="row rv"><small>Programming languages</small><p class="words"><b>Java</b><b>Python</b><b>C</b></p><div class="scale"></div></div>
+<div class="row rv"><small>Web development</small><p class="words"><b>HTML</b><b>CSS</b><b>JavaScript</b></p><div class="scale"></div></div>
+<div class="row rv"><small>Technologies</small><p class="words"><b>IoT</b><b>Git &amp; GitHub</b><b>APIs</b><b>MongoDB</b></p><div class="scale"></div></div>
+<div class="row rv"><small>Tools</small><p class="words"><b>VS Code</b><b>Git Bash</b><b>GitHub</b><b>Figma</b></p><div class="scale"></div></div>
+<div class="row learn rv"><small>Currently learning</small><p class="words"><b>Data Structures &amp; Algorithms</b><b>IoT</b><b>AI/ML</b><b>Web development</b></p><div class="scale"></div></div>
+</div>
+</section>
+
+<section id="activities">
+<h2>Activities</h2>
+<ul class="pips">
+<li class="rv"><h3>Hackathons</h3><p>Took part in several hackathons, building working prototypes under time pressure.</p></li>
+<li class="rv"><h3>Technical clubs</h3><p>Member of technical clubs, working with peers on projects and events.</p></li>
+<li class="rv"><h3>Open source events</h3><p>Attend open source events and workshops to learn how real projects are built together.</p></li>
+</ul>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+<div class="plates rv">
+<div class="plate"><h3>Your first project</h3><p>Add a title, one line on what it does, the tools you used and a GitHub link.</p></div>
+<div class="plate"><h3>Your second project</h3><p>A hackathon or IoT build works well here. Describe the problem and your part in it.</p></div>
+</div>
+</section>
+
+<section id="contact" style="grid-template-columns:1fr">
+<div class="rv">
+<p class="hello">Let's build something together.</p>
+<div class="links"><a href="https://github.com/parinitha0725" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/parinitha-krishna-297662370" target="_blank" rel="noopener">LinkedIn</a></div>
+</div>
+</section>
+<footer>&copy; Parinitha B K</footer>
+</div>
+<script>
+(()=>{
+const rm=matchMedia('(prefers-reduced-motion:reduce)').matches,NS='http://www.w3.org/2000/svg',tk=document.getElementById('ticks');
+for(let i=0;i<60;i++){const major=i%5===0,a=i*6*Math.PI/180,r1=major?164:172,r2=182,l=document.createElementNS(NS,'line');
+l.setAttribute('class','tick');l.setAttribute('stroke-width',major?4:1.5);
+l.setAttribute('x1',200+Math.sin(a)*r1);l.setAttribute('y1',200-Math.cos(a)*r1);l.setAttribute('x2',200+Math.sin(a)*r2);l.setAttribute('y2',200-Math.cos(a)*r2);tk.appendChild(l)}
+const hh=document.getElementById('hh'),mh=document.getElementById('mh'),sh=document.getElementById('sh');
+const rot=(e,d)=>e.setAttribute('transform','rotate('+d+' 200 200)');
+function clock(){const n=new Date(),s=n.getSeconds()+(rm?0:n.getMilliseconds()/1000),m=n.getMinutes()+s/60,h=(n.getHours()%12)+m/60;
+rot(sh,s*6);rot(mh,m*6);rot(hh,h*30);if(!rm)requestAnimationFrame(clock)}
+clock();if(rm)setInterval(clock,1000);
+const els=document.querySelectorAll('.rv');
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+els.forEach(e=>io.observe(e));
+})();
+</script>
+</body>
+</html>
